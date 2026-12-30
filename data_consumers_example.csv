@@ -1,0 +1,3 @@
+consumer_id,name,category,sanctioned_load_kw
+C001,Sample Domestic,DOMESTIC,3
+C002,Sample Commercial,COMMERCIAL,5
