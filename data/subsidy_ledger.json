@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "applications": [
+    {
+      "application_id": "SUB-C001-P001",
+      "consumer_id": "C001",
+      "plant_id": "P001",
+      "category": "DOMESTIC",
+      "capacity_kwp": "2.5",
+      "commissioning_date": "2026-04-10",
+      "application_date": "2026-04-10",
+      "inspection_deadline": "2026-07-09",
+      "status": "PENDING_INSPECTION",
+      "base_subsidy_amount": "69000.00",
+      "approved_subsidy_amount": "0.00",
+      "inspection_date": null,
+      "disbursement_date": null,
+      "is_refiled": false,
+      "remarks": ""
+    },
+    {
+      "application_id": "SUB-C002-P002",
+      "consumer_id": "C002",
+      "plant_id": "P002",
+      "category": "COMMERCIAL",
+      "capacity_kwp": "4",
+      "commissioning_date": "2026-04-10",
+      "application_date": "2026-04-10",
+      "inspection_deadline": null,
+      "status": "NOT_ELIGIBLE",
+      "base_subsidy_amount": "0.00",
+      "approved_subsidy_amount": "0.00",
+      "inspection_date": null,
+      "disbursement_date": null,
+      "is_refiled": false,
+      "remarks": ""
+    }
+  ]
+}

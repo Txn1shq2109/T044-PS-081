@@ -1,0 +1,15 @@
+{
+  "theme": "light",
+  "layout_density": "comfortable",
+  "sidebar_style": "dark_navy",
+  "sidebar_collapsed": false,
+  "show_kpi_cards": true,
+  "show_charts": true,
+  "show_recent_activity": true,
+  "show_notifications": true,
+  "default_landing_page": "Dashboard",
+  "currency_symbol": "INR",
+  "date_format": "YYYY-MM-DD",
+  "number_format": "standard",
+  "last_updated": "2026-11-15T21:13:28.550436"
+}

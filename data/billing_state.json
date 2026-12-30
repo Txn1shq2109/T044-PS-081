@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "consumers": {
+    "C001": {
+      "energy_bank_kwh": "150.00",
+      "credit_balance": "0.00",
+      "accepted_export_history": [
+        "250",
+        "100",
+        "250"
+      ]
+    },
+    "C002": {
+      "energy_bank_kwh": "0.00",
+      "credit_balance": "0.00",
+      "accepted_export_history": [
+        "100",
+        "100",
+        "100"
+      ]
+    }
+  }
+}

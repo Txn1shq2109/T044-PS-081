@@ -1,0 +1,4 @@
+consumer_id,year,month,net_units,bank_opening_kwh,bank_drawdown_kwh,bank_added_kwh,bank_closing_kwh,forfeited_kwh,net_billed_units,energy_charges,fixed_charges,electricity_duty,gross_amount,credit_applied,net_payable,reading_status,estimated_export
+C001,2026,4,150,150.00,150,0.00,0.00,0.00,0,0.00,150.00,0.00,150.00,0.00,150.00,ACCEPTED,False
+C001,2026,5,-150,0.00,0.00,150,150.00,0.00,0.00,0.00,150.00,0.00,150.00,0.00,150.00,ACCEPTED,False
+C002,2026,4,200,0.00,0.00,0.00,0.00,0.00,200.00,1800.00,750.00,108.00,2658.00,0.00,2658.00,ACCEPTED,False

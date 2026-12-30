@@ -1,0 +1,4 @@
+consumer_id,year,month,import_kwh,export_kwh
+C001,2026,4,250,100
+C001,2026,5,100,250
+C002,2026,4,300,100

@@ -1,0 +1,3 @@
+application_id,consumer_id,plant_id,category,capacity_kwp,commissioning_date,application_date,inspection_deadline,status,base_subsidy_amount,approved_subsidy_amount,inspection_date,disbursement_date,is_refiled,remarks
+SUB-C001-P001,C001,P001,DOMESTIC,2.50,2026-04-10,2026-04-10,2026-07-09,PENDING_INSPECTION,69000.00,0.00,,,False,
+SUB-C002-P002,C002,P002,COMMERCIAL,4.00,2026-04-10,2026-04-10,,NOT_ELIGIBLE,0.00,0.00,,,False,

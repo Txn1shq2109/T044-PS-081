@@ -1,0 +1,3 @@
+plant_id,consumer_id,capacity_kwp,commissioning_date
+P001,C001,2.5,2026-04-10
+P002,C002,4,2026-04-10
